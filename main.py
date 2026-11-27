@@ -54,6 +54,8 @@ def show_suggestions(search_term):
                 info=["totalhits", "suggestion"],
                 enable_rewrites=True
                 )
+    print(f"Es wurden {results.totalhits} Suchergebnisse gefunden.")
+
     titles = list(results.pages.keys())
     suggestions = difflib.get_close_matches(
       search_term,
