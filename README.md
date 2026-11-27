@@ -43,3 +43,11 @@ Im Mittelpunkt stehen die Anwendung von Funktionen, Schleifen, Bedingungen, List
 ## Projektstatus
 
 Persönliches Lernprojekt in Entwicklung.
+
+## Aktueller Entwicklungsstand
+
+Die grundlegenden Such- und Anzeigefunktionen sind implementiert.
+
+Die Suchfunktion unterstützt alternative Suchvorschläge und die Auswahl passender Artikel.
+
+Das Projekt wird kontinuierlich weiterentwickelt. Weitere Verbesserungen an der Suchlogik und der Benutzerführung sind vorgesehen.
