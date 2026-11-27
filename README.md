@@ -2,30 +2,44 @@
 
 ## Projektbeschreibung
 
-Mini Wikipedia ist eine Python-Anwendung, mit der Wikipedia-Artikel über eine textbasierte Benutzeroberfläche gesucht werden können.
+Mini Wikipedia ist eine Python-Anwendung zur Suche nach Wikipedia-Artikeln über eine textbasierte Benutzeroberfläche.
 
-Das Programm ermöglicht die Eingabe eines Suchbegriffs und verarbeitet die Suchergebnisse der Wikipedia-Suche. Wenn kein passender Artikel gefunden wird, können alternative Suchbegriffe vorgeschlagen werden.
+Benutzer können einen Suchbegriff eingeben und erhalten bei einem gefundenen Artikel den Titel, eine kurze Zusammenfassung und einen direkten Link zum Originalartikel.
+
+Wird kein passender Artikel gefunden, bietet das Programm alternative Suchvorschläge an.
 
 ## Funktionen
 
 - Textbasiertes Hauptmenü
 - Suche nach Wikipedia-Artikeln
-- Verarbeitung von Suchergebnissen
-- Anzeige alternativer Suchvorschläge
-- Unterstützung bei der Suche nach ähnlich geschriebenen Begriffen
+- Anzeige des Artikeltitels
+- Ausgabe einer Zusammenfassung mit maximal 500 Zeichen
+- Anzeige des direkten Wikipedia-Links
+- Bis zu drei alternative Suchvorschläge
+- Auswahl eines vorgeschlagenen Artikels
+- Behandlung ungültiger Benutzereingaben
 
 ## Verwendete Technologien
 
-- Python
-- Wikipedia Python Library
-- difflib
+- **Python:** Programmiersprache
+- **Wikipedia-API (wikipediaapi):** Zugriff auf Wikipedia-Artikel
+- **difflib:** Ermittlung ähnlicher Suchbegriffe
 
-## Ziel des Projekts
+## Technische Umsetzung
 
-Das Projekt dient dazu, praktische Erfahrungen in der Python-Programmierung zu sammeln und grundlegende Programmierkonzepte anzuwenden.
+Das Programm ist in mehrere Funktionen unterteilt:
 
-Dabei stehen insbesondere Funktionen, Bedingungen, Listen, Benutzereingaben und die Arbeit mit externen Bibliotheken im Mittelpunkt.
+- `show_menu()`: Zeigt das Hauptmenü an und verarbeitet die Menüauswahl.
+- `search_article()`: Sucht einen Artikel und gibt dessen Informationen aus.
+- `show_suggestions()`: Ermittelt alternative Suchvorschläge und ermöglicht deren Auswahl.
+- `main()`: Steuert den Programmablauf.
+
+## Projektziel
+
+Das Projekt dient dazu, praktische Erfahrungen in der Python-Programmierung zu sammeln.
+
+Im Mittelpunkt stehen die Anwendung von Funktionen, Schleifen, Bedingungen, Listen, Strings, Benutzereingaben und die Arbeit mit externen Bibliotheken.
 
 ## Projektstatus
 
-Das Projekt befindet sich in der Entwicklung und wird schrittweise erweitert.
+Persönliches Lernprojekt in Entwicklung.
